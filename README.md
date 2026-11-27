@@ -1,4 +1,4 @@
-# BANKERCHANGER
+# Skyrust
 
 Decentralized boxing-only prediction market built on Stellar Soroban.
 
@@ -26,7 +26,7 @@ docs/         Architecture and API documentation
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/your-org/bankerchanger.git && cd bankerchanger
+git clone https://github.com/rustdavolee/skyrust.git && cd skyrust
 
 # 2. Set up environment files
 cp backend/.env.example backend/.env
